@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -20,8 +21,12 @@
     </a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     <nav class="nav" id="primary-nav">
-      <a href="#about">About</a><a href="#purpose">Our Purpose</a><a href="#work">What We Do</a>
-      <a href="#community">Our Community</a><a href="#involved">Get Involved</a><a class="nav-cta" href="#help">Seek Legal Help</a>
+      <a href="#about">About</a>
+      <a href="#purpose">Our Purpose</a>
+      <a href="#work">What We Do</a>
+      <a href="#community">Our Community</a>
+      <a href="#involved">Get Involved</a>
+      <a class="nav-cta" href="#help">Seek Legal Help</a>
     </nav>
   </header>
 
@@ -51,11 +56,17 @@
       <div class="section-copy">
         <p class="eyebrow">THE PARENT ORGANISATION</p>
         <h2>What is <em>Rahat Sewa Sansthan?</em></h2>
-        <p>Rahat Sewa Sansthan is an organisation committed to advancing access to justice and extending legal assistance to individuals facing social and economic disadvantages. Established in 2007, the organisation endeavours to address barriers that hamper the effective exercise of legal rights and access to appropriate legal remedies. Through its initiatives, it seeks to strengthen legal awareness and facilitate access to justice for those who may otherwise remain excluded from the legal system.</p>
+        <p>Established in 2007, Rahat Sewa Sansthan is a non-governmental organisation committed to social welfare, environmental protection and community development. With over 20 aims and objectives guiding its work, the organisation undertakes initiatives across different areas, working towards these objectives through ongoing activities, community outreach and awareness programmes.</p>
+        <p>Its work evolves with the needs of society, addressing various social and environmental concerns while supporting underserved communities. Rahat Sewa Sansthan also welcomes donations, volunteers and collaborations to strengthen its efforts and extend its reach.</p>
+        <p>Her Counsel, its flagship initiative, focuses on advancing women's access to legal assistance, awareness and justice.</p>
       </div>
     </section>
 
+    <!-- HER COUNSEL: LOGO LEFT, INFORMATION RIGHT -->
     <section class="section counsel-section">
+      <div class="counsel-logo-panel">
+        <img src="assets/her-counsel-logo.png" alt="Her Counsel logo">
+      </div>
       <div class="section-copy">
         <p class="eyebrow">OUR FLAGSHIP PROJECT</p>
         <h2>Her <em>Counsel.</em></h2>
@@ -65,22 +76,37 @@
         <p>The initiative further seeks to assist women in pursuing insurance benefits, statutory dues and other lawful financial claims.</p>
         <p>Rooted in the principles of equality, dignity and gender justice, Her Counsel endeavours to ensure that economic vulnerability does not become an inhibition to the realisation of rights guaranteed under law.</p>
       </div>
-      <div class="counsel-logo-panel">
-        <img src="assets/her-counsel-logo.png" alt="Her Counsel logo">
-      </div>
     </section>
 
+    <!-- FOUNDERS NOTE -->
     <section class="section founder-section" id="founders-note">
       <p class="eyebrow">A NOTE FROM THE FOUNDER</p>
-      <div class="founder-inner">
-        <div class="founder-portrait"><img src="assets/founder-photo.jpg" alt="Founder of Her Counsel"></div>
-        <div class="founder-content">
+
+      <div class="founder-inner" style="display:flex; flex-direction:column; align-items:center;">
+
+        <div class="founder-portrait" style="width:100%; display:flex; justify-content:center; margin-top:28px;">
+          <img src="assets/founder-photo.jpg"
+               alt="Devisha Dayal"
+               style="display:block; margin:0 auto; max-width:100%;">
+        </div>
+
+        <div style="text-align:center; width:100%; margin:22px auto 32px;">
+          <h3 style="margin-bottom:8px;">Devisha Dayal</h3>
+          <p>Advocate, Supreme Court of India and High Courts of Delhi and Uttar Pradesh | Programme Lead, Her Counsel</p>
+          <p>Secretary, Relief Service Institute</p>
+        </div>
+
+        <div class="founder-content" style="width:100%;">
           <h2>The distance between a right and the person who needs it.</h2>
           <div class="founder-text">
             <p>She is rarely alone. Beside her is a mama, a dada, or a son barely old enough to read the signboards, guiding her through a building she has never entered. She has left the house many times for the kitchen and the market. This is the first time she has left it for herself. Her husband has died, and the world now wants proof. In her hands is a plastic folder, the zip long since broken, and at three counters she has been told she is at the wrong one.</p>
+
             <p>She is only an example. The woman at the counter may be a daughter denied her inheritance, a worker owed her dues, or a wife who does not know which paper she needs. We live in a country where women have helped put a spacecraft on the moon, and where another woman can spend a lifetime a few kilometres from the office that holds her entitlement and never reach it.</p>
+
             <p>I did not come to law through hardship. I came to it through a house where the system worked for us, quietly. The women who kept that house running lived under the same laws I did and met an entirely different state. The statute was identical. The distance between the statute and the person was not.</p>
+
             <p>Rahat Sewa Sansthan was established in 2007 and found its feet in 2020, with small donation drives. That work met a need for a day, not for the day after. In 2026, through Her Counsel, it has a purpose it can state in a sentence: we begin where most legal aid does not, with a piece of paper and the woman who does not know which office issues it. We treat a woman's story as hers, not ours to display. We respect her time as the scarce thing it is. And we measure ourselves by one question: did the claim reach the person it belonged to?</p>
+
             <p>Rights are usually spoken of as things people have. In practice, they are things people reach. Our work is to shorten the reach.</p>
           </div>
         </div>
@@ -104,8 +130,9 @@
       </div>
     </section>
 
+    <!-- WHAT WE DO: NO SECTION NUMBER OR SERVICE NUMBERS -->
     <section class="section work-section" id="work">
-      <p class="eyebrow">05 — WHAT WE DO</p>
+      <p class="eyebrow">WHAT WE DO</p>
       <div class="work-heading">
         <div>
           <p class="eyebrow">HER COUNSEL · SEEK LEGAL HELP</p>
@@ -120,7 +147,6 @@
 
       <div class="services services-five">
         <article>
-          <span>01</span>
           <h3>Compensation Claims</h3>
           <p>Helping widows and dependants claim compensation they are legally entitled to after the loss of an earning member.</p>
           <ul>
@@ -130,8 +156,8 @@
             <li>Guidance on filing, documentation and follow-up with tribunals</li>
           </ul>
         </article>
+
         <article>
-          <span>02</span>
           <h3>Insurance, Pension &amp; Provident Fund</h3>
           <p>Assisting women in claiming insurance proceeds, pension benefits and provident fund dues that are rightfully theirs.</p>
           <ul>
@@ -141,8 +167,8 @@
             <li>Support with disputed or delayed claim settlements</li>
           </ul>
         </article>
+
         <article>
-          <span>03</span>
           <h3>Property &amp; Inheritance Rights</h3>
           <p>Supporting women in asserting their rights over property and inheritance under personal and statutory law.</p>
           <ul>
@@ -152,8 +178,8 @@
             <li>Guidance on rights under the Hindu Succession Act and related statutes</li>
           </ul>
         </article>
+
         <article>
-          <span>04</span>
           <h3>Legal Awareness</h3>
           <p>Equipping women with the knowledge to understand and assert their rights — not just in individual cases, but independently.</p>
           <ul>
@@ -163,8 +189,8 @@
             <li>Information on where and how to seek further legal help</li>
           </ul>
         </article>
+
         <article>
-          <span>05</span>
           <h3>Legal Aid</h3>
           <p>Providing direct legal aid to women who cannot afford representation, ensuring no one is left without a voice in legal proceedings.</p>
           <ul>
@@ -209,6 +235,7 @@
         <h2>Be part of a more <em>equitable future.</em></h2>
         <p>We welcome enquiries from advocates, law students, volunteers and organisations interested in collaborating with Her Counsel.</p>
       </div>
+
       <form class="form" id="volunteer-form">
         <h3>Volunteer / Collaborate</h3>
         <label>Full name *<input name="name" autocomplete="name" required></label>
@@ -241,6 +268,7 @@
           <div><dt>HOURS</dt><dd>Monday to Sunday, 10 am–4 pm</dd></div>
         </dl>
       </div>
+
       <form class="form help-form" id="help-form">
         <h3>Request a call</h3>
         <label>Full name *<input name="name" required></label>
