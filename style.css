@@ -1039,5 +1039,7 @@ h1,h2,h3{
 
   .founder-content h2{
     margin-top:0;
-  }
+  
+.work-section > .eyebrow{
+  display:none;
 }
