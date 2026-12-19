@@ -1,4 +1,3 @@
-
 *{box-sizing:border-box}
 
 :root{
@@ -441,6 +440,10 @@ h1,h2,h3{
 
 .work-section{
   background:var(--ivory);
+}
+
+.work-section > .eyebrow{
+  display:none;
 }
 
 .work-heading{
