@@ -1,4 +1,3 @@
-
 *{box-sizing:border-box}
 
 :root{
@@ -196,12 +195,36 @@ h1,h2,h3{
   right:16px;
   bottom:14px;
   color:white;
-  font-size:12px;
+  font-size:10px;
   font-weight:700;
-  letter-spacing:4px;
+  letter-spacing:2px;
   text-shadow:0 1px 8px #0009;
-  opacity:.72;
+  opacity:.65;
   pointer-events:none;
+  z-index:2;
+}
+
+/* IMAGE WATERMARKS */
+
+.founder-portrait,
+.community-gallery figure{
+  position:relative;
+}
+
+.image-watermark{
+  position:absolute;
+  right:10px;
+  bottom:10px;
+  z-index:3;
+  color:white;
+  font-family:"DM Sans",sans-serif;
+  font-size:9px;
+  font-weight:700;
+  letter-spacing:1.8px;
+  text-shadow:0 1px 7px #000b;
+  opacity:.68;
+  pointer-events:none;
+  white-space:nowrap;
 }
 
 /* GENERAL SECTIONS */
@@ -246,11 +269,17 @@ h1,h2,h3{
   min-height:260px;
 }
 
+/* Remove the white background appearance from the Rahat logo image */
+.logo-panel{
+  background:var(--ivory);
+}
+
 .logo-panel img{
   width:100%;
   max-width:310px;
   max-height:230px;
   object-fit:contain;
+  mix-blend-mode:multiply;
 }
 
 /* ABOUT HER COUNSEL */
@@ -307,6 +336,7 @@ h1,h2,h3{
   align-items:center !important;
   margin:25px auto 0 !important;
   isolation:isolate;
+  overflow:hidden;
 }
 
 .founder-portrait::before{
@@ -915,5 +945,19 @@ h1,h2,h3{
     font-size:10px !important;
     line-height:1.65 !important;
     margin-bottom:12px !important;
+  }
+
+  .image-watermark{
+    font-size:7px;
+    letter-spacing:1px;
+    right:5px;
+    bottom:5px;
+  }
+
+  .watermark{
+    font-size:9px;
+    letter-spacing:1.5px;
+    right:10px;
+    bottom:10px;
   }
 }
