@@ -961,3 +961,34 @@ h1,h2,h3{
     bottom:10px;
   }
 }
+/* WEBSITE DEVELOPMENT CREDIT */
+
+.website-credit {
+  text-align: center;
+  padding: 22px 15px;
+  margin-top: 0;
+  background: #291a23;
+  border-top: 1px solid #59424d;
+  color: #FAF8F4;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  line-height: 1.8;
+}
+
+.website-credit span {
+  display: block;
+  color: #C7A66A;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.website-credit strong {
+  display: block;
+  color: #FAF8F4;
+  font-family: "Playfair Display", serif;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+}
