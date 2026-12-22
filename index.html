@@ -11,7 +11,140 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .cookie-banner {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      max-width: 760px;
+      margin: auto;
+      z-index: 9999;
+      background: #FAF8F4;
+      color: #292929;
+      border: 1px solid #C7A66A;
+      border-radius: 12px;
+      padding: 22px;
+      box-shadow: 0 8px 35px rgba(0,0,0,.18);
+      font-family: "DM Sans", sans-serif;
+    }
+
+    .cookie-banner h3,
+    .cookie-modal h3 {
+      font-family: "Playfair Display", serif;
+      color: #512D38;
+      margin: 0 0 10px;
+    }
+
+    .cookie-banner p,
+    .cookie-modal p {
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0 0 14px;
+    }
+
+    .cookie-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .cookie-actions button {
+      padding: 11px 17px;
+      border: 1px solid #512D38;
+      border-radius: 5px;
+      cursor: pointer;
+      font: inherit;
+      font-size: 13px;
+    }
+
+    .cookie-accept {
+      background: #512D38;
+      color: white;
+    }
+
+    .cookie-reject {
+      background: transparent;
+      color: #512D38;
+    }
+
+    .cookie-settings {
+      background: #C7A66A;
+      color: #292929;
+    }
+
+    .cookie-link {
+      color: #512D38;
+      text-decoration: underline;
+    }
+
+    .cookie-modal {
+      display: none;
+      position: fixed;
+      z-index: 10000;
+      inset: 0;
+      background: rgba(0,0,0,.55);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .cookie-modal-content {
+      background: #FAF8F4;
+      color: #292929;
+      padding: 25px;
+      border-radius: 12px;
+      max-width: 480px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+    }
+
+    .cookie-modal label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 15px 0;
+      font-size: 14px;
+    }
+
+    .cookie-modal input {
+      accent-color: #512D38;
+    }
+
+    .policy-section {
+      scroll-margin-top: 90px;
+    }
+
+    .footer-policy-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin: 15px 0;
+    }
+
+    .footer-policy-links a {
+      color: inherit;
+      text-decoration: underline;
+      font-size: 13px;
+    }
+
+    @media(max-width:600px) {
+      .cookie-banner {
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+        padding: 17px;
+      }
+
+      .cookie-actions button {
+        flex: 1;
+      }
+    }
+  </style>
 </head>
+
 <body>
   <div class="topline">AN INITIATIVE BY RAHAT SEWA SANSTHAN</div>
 
@@ -79,14 +212,12 @@
 
     <section class="section founder-section" id="founders-note">
       <p class="eyebrow">A NOTE FROM THE FOUNDER</p>
-
       <div class="founder-inner">
         <div class="founder-left">
           <div class="founder-portrait">
             <img src="assets/founder-photo.jpg" alt="Devisha Dayal">
             <span class="image-watermark">RAHAT SE RAHAT</span>
           </div>
-
           <div class="founder-designation">
             <h3>Devisha Dayal</h3>
             <p>Advocate, Supreme Court of India</p>
@@ -94,18 +225,13 @@
             <p>Secretary - Rahat Sewa Sansthan</p>
           </div>
         </div>
-
         <div class="founder-content">
           <h2>The distance between a right and the person who needs it.</h2>
           <div class="founder-text">
             <p>She is rarely alone. Beside her is a mama, a dada, or a son barely old enough to read the signboards, guiding her through a building she has never entered. She has left the house many times for the kitchen and the market. This is the first time she has left it for herself. Her husband has died, and the world now wants proof. In her hands is a plastic folder, the zip long since broken, and at three counters she has been told she is at the wrong one.</p>
-
             <p>She is only an example. The woman at the counter may be a daughter denied her inheritance, a worker owed her dues, or a wife who does not know which paper she needs. I come from a country where women have helped put a spacecraft on the moon, and where another woman can spend a lifetime a few kilometres from the office that holds her entitlement and never reach it.</p>
-
             <p>I did not come to law through hardship. I came to it through a house where the system worked for us, quietly. The women who kept that house running lived under the same laws I did and met an entirely different state. The statute was identical. The distance between the statute and the person was not.</p>
-
             <p>Rahat Sewa Sansthan was established in 2007 and found its feet in 2020, with small donation drives. That work met a need for a day, not for the day after. In 2026, through Her Counsel, it has a purpose it can state in a sentence: we begin where most legal aid does not, with a piece of paper and the woman who does not know which office issues it. We treat a woman's story as hers, not ours to display. We respect her time as the scarce thing it is. And we measure ourselves by one question: did the claim reach the person it belonged to?</p>
-
             <p>Rights are usually spoken of as things people have. In practice, they are things people reach. Our work is to shorten the reach.</p>
           </div>
         </div>
@@ -143,7 +269,6 @@
           <p>We do not promise outcomes. What we do is ensure that every woman who comes to us receives informed, dignified support in pursuing what she is entitled to under the law.</p>
         </div>
       </div>
-
       <div class="services services-five">
         <article>
           <h3>Compensation Claims</h3>
@@ -155,7 +280,6 @@
             <li>Guidance on filing, documentation and follow-up with tribunals</li>
           </ul>
         </article>
-
         <article>
           <h3>Insurance, Pension &amp; Provident Fund</h3>
           <p>Assisting women in claiming insurance proceeds, pension benefits and provident fund dues that are rightfully theirs.</p>
@@ -166,7 +290,6 @@
             <li>Support with disputed or delayed claim settlements</li>
           </ul>
         </article>
-
         <article>
           <h3>Property &amp; Inheritance Rights</h3>
           <p>Supporting women in asserting their rights over property and inheritance under personal and statutory law.</p>
@@ -177,7 +300,6 @@
             <li>Guidance on rights under the Hindu Succession Act and related statutes</li>
           </ul>
         </article>
-
         <article>
           <h3>Legal Awareness</h3>
           <p>Equipping women with the knowledge to understand and assert their rights — not just in individual cases, but independently.</p>
@@ -188,7 +310,6 @@
             <li>Information on where and how to seek further legal help</li>
           </ul>
         </article>
-
         <article>
           <h3>Legal Aid</h3>
           <p>Providing direct legal aid to women who cannot afford representation, ensuring no one is left without a voice in legal proceedings.</p>
@@ -240,7 +361,6 @@
         <h2>Be part of a more <em>equitable future.</em></h2>
         <p>We welcome enquiries from advocates, law students, volunteers and organisations interested in collaborating with Her Counsel.</p>
       </div>
-
       <form class="form" id="volunteer-form">
         <h3>Volunteer / Collaborate</h3>
         <label>Full name *<input name="name" autocomplete="name" required></label>
@@ -273,7 +393,6 @@
           <div><dt>HOURS</dt><dd>10 am–4 pm, Monday to Friday</dd></div>
         </dl>
       </div>
-
       <form class="form help-form" id="help-form">
         <h3>Request a call</h3>
         <label>Full name *<input name="name" required></label>
@@ -305,35 +424,4 @@
           <span>I understand this is an initial enquiry and not legal advice.</span>
         </label>
         <button class="button button-gold" type="submit">Prepare enquiry</button>
-        <p class="form-note">Your email app opens with a draft for you to review and send. Nothing is sent automatically. Please do not share documents or sensitive case details.</p>
-      </form>
-    </section>
-
-    <section class="section privacy-section">
-      <p class="eyebrow">YOUR DIGNITY. YOUR PRIVACY.</p>
-      <p>Information shared through an enquiry should be used only to respond to that enquiry and handled with appropriate care. Please do not submit documents or sensitive case details through this website. The organisation should review and approve its privacy procedures before launch.</p>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer-brand">
-      <img src="assets/her-counsel-logo.png" alt="Her Counsel logo">
-      <div>
-        <strong>Her Counsel</strong>
-        <span>An initiative of Rahat Sewa Sansthan</span>
-      </div>
-    </div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">What We Do</a>
-      <a href="#community">Our Community</a>
-      <a href="#help">Seek Legal Help</a>
-    </nav>
-    <p class="disclaimer">Information on this website is for general awareness and is not legal advice. Submitting an enquiry does not create a lawyer-client relationship.</p>
-    <small>© <span id="year"></span> Rahat Sewa Sansthan. All rights reserved.</small>
-    <p class="credit">Website Development & Volunteer Contribution <strong>Sharwari Gosavi</strong></p>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+        <p class="form-note">Your email app opens wit
